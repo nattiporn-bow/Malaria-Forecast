@@ -14,10 +14,9 @@ The manuscript runs the same pipeline at district level (811 districts) on restr
 | `malaria_province_monthly_2559_2568.csv` | Demo input: monthly malaria counts by province, 2016–2025 |
 | `malaria_province_year_area_type_2559_2568.csv` | Demo input: yearly malaria counts by province and transmission-area type, 2016–2025 |
 | `ERA5Land_Thailand_2016_2025.csv` | Demo input: monthly ERA5-Land climate by district, 2016–2025 |
-| `download_malaria_monthly_2568.py` | Downloads the monthly province table from the public DDC malaria MIS overview |
 | `LICENSE` | MIT License |
 
-The notebook is self-contained: it needs no other code file from this repository.
+The notebook is self-contained: it needs no other code file.
 
 ## Data
 
@@ -35,14 +34,6 @@ The notebook is self-contained: it needs no other code file from this repository
 - **`ERA5Land_Thailand_2016_2025.csv`**: ERA5-Land monthly aggregates (Muñoz-Sabater et al., 2021), extracted by district through Google Earth Engine. It has one row per district per month, with `ADM2_CODE`, `district`, `province`, `lat`, `lon`, `rain_mm_sum`, `temp_c_mean` and `RH_mean`. ERA5-Land is distributed under the Copernicus licence, which requires attribution.
 
 The demo notebook averages the district climate values within each province (unweighted mean) and joins them to the malaria counts on `province_id` = `ADM2_CODE` // 100. The point of each province used by the spatial KNN is the mean of its district coordinates.
-
-`download_malaria_monthly_2568.py` downloads the province table from the public DDC malaria MIS overview (<https://malaria.ddc.moph.go.th/malariar10/malaria_summary.php>), one month per request:
-
-```bash
-python download_malaria_monthly_2568.py 2016 2025
-```
-
-The site limits the request rate. The script waits 2 seconds between requests, skips years that are already downloaded and stops on HTTP 429.
 
 ### Restricted data (manuscript analysis)
 
