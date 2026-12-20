@@ -1,5 +1,7 @@
 # Province-level malaria forecasting in Thailand using climate-informed GeoAI and time-series models
 
+[![DOI](https://zenodo.org/badge/github/1389335756.svg)](https://doi.org/10.5281/zenodo.25458627)
+
 This repository contains a province-level version of the analysis pipeline of the master's thesis *Development of an Intelligent Spatial Model for Malaria Forecasting in Thailand Using Machine Learning and Deep Learning Techniques* (Kasetsart University) and the related manuscript *District-level malaria forecasting in Thailand using climate-informed GeoAI and time-series models*.
 
 The pipeline links national malaria surveillance data with ERA5-Land climate data for 2016–2025 for each of Thailand's 77 provinces. It fills missing climate values by spatial K-nearest-neighbour (KNN) imputation, groups provinces by K-means clustering of their malaria cases in the transmission-area types of the national programme, and caps outliers using bounds estimated from 2016–2024. It then fits seven forecasting models for each province, selects the best one by expanding-window validation, forecasts monthly malaria cases for 2026 and labels each province as high risk (a 2026 forecast of at least one case that exceeds the province's 2021–2025 median annual count) or low risk.
