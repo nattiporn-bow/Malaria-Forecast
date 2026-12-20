@@ -1,0 +1,48 @@
+{
+  "upload_type": "software",
+  "title": "Province-level malaria forecasting in Thailand using climate-informed GeoAI and time-series models",
+  "creators": [
+    {
+      "name": "Thepwilai, Nattiporn",
+      "affiliation": "Department of Biomedical Data Science, Faculty of Science, Kasetsart University, Bangkok, Thailand"
+    },
+    {
+      "name": "Areechokchai, Darin",
+      "affiliation": "Office of Senior Expert Committee, Department of Disease Control, Ministry of Public Health, Nonthaburi, Thailand"
+    },
+    {
+      "name": "Wannigama, Dhammika Leshan",
+      "affiliation": "Department of Infectious Diseases and Infection Control, Yamagata Prefectural Central Hospital, Yamagata, Japan; Center of Excellence in Antimicrobial Resistance and Stewardship, Faculty of Medicine, Chulalongkorn University, Bangkok, Thailand"
+    },
+    {
+      "name": "Saethang, Thammakorn",
+      "affiliation": "Department of Computer Science, Faculty of Science, Kasetsart University, Bangkok, Thailand"
+    }
+  ],
+  "description": "<p>Province-level demonstration of the analysis pipeline of the manuscript <em>District-level malaria forecasting in Thailand using climate-informed GeoAI and time-series models</em>. The Jupyter notebook <code>RunModel27.9-province-demo.ipynb</code> links monthly malaria counts with ERA5-Land climate data for 2016–2025 for Thailand's 77 provinces. It fills missing climate values by spatial K-nearest-neighbour imputation, clusters provinces by K-means on their cases in the transmission-area types of the national programme, and caps outliers at bounds estimated from 2016–2024. It then compares seven forecasting models (ARIMA, SARIMA, SARIMAX, univariate LSTM, multivariate LSTM, GRU and XGBoost) by expanding-window validation, tests the selected model on 2025, forecasts monthly cases for 2026 and classifies each province as high or low risk.</p><p>The manuscript runs the same pipeline at district level (811 districts) on restricted case-level records, which are not included. The aggregated province-level input files are included so that the whole pipeline can be run; the province results show that the workflow runs end to end and are not the results reported in the manuscript.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Malaria forecasting",
+    "GeoAI",
+    "time-series modelling",
+    "climate-informed surveillance",
+    "machine learning",
+    "Thailand",
+    "ERA5-Land"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.24381/cds.68d2bb30",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5194/essd-13-4349-2021",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "The MIT License covers the code only. The malaria counts were derived from the Malaria Online system of the Division of Vector Borne Diseases, Department of Disease Control, Ministry of Public Health, Thailand, and remain subject to its terms. The ERA5-Land values (Copernicus Climate Change Service) are subject to the Copernicus licence; they were extracted through Google Earth Engine for the units of the FAO Global Administrative Unit Layers 2015 (level 2), used under the FAO licence for non-commercial purposes. This work was supported by the Department of Computer Science and International SciKU Branding (ISB), Faculty of Science, Kasetsart University."
+}
